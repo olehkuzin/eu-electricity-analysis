@@ -26,5 +26,6 @@ Jupyter kernel, žádný API klíč navíc nepotřebuje.
 Výstupy všech notebooků jsou uložené přímo v `.ipynb` souborech (výpisy
 buněk), takže spuštění není nutné pro čtení výsledků.
 
-Stažená data (CSV) nejsou součástí tohoto repozitáře, jen notebooky
-a dokumentace.
+Surová a mezivýstupní data z API nejsou součástí repozitáře; ve složce `data/`
+jsou uloženy finální datasety (`FINAL_DATASET_{CZ,AT,DE}.csv` a `gas_prices_CZ.csv`)
+potřebné pro spuštění analytických notebooků.

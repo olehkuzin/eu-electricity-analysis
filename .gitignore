@@ -1,4 +1,8 @@
-data/
+data/*
+!data/FINAL_DATASET_CZ.csv
+!data/FINAL_DATASET_AT.csv
+!data/FINAL_DATASET_DE.csv
+!data/gas_prices_CZ.csv
 .env
 __pycache__/
 *.pyc
